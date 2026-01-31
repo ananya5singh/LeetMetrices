@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;box-sizing: border-box;
+}
+body{
+    background-color: rgb(219, 215, 215);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+flex-direction: column;
+gap: .5rem;
+background: #ef9090;
+border-radius: 10px;
+width:50%;
+max-width: 400px;
+padding:15px;
+}
+h1{
+    font-size: 2.5rem;
+}
+.user{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    gap: 8px;
+}
+.user-input{
+    width: 100%;
+    height: 30px;
+       display: flex;
+gap: 48px;
+}
+#user-name{
+    border-radius:5px;
+    border-style:hidden;
+    padding:.5rem;
+    width:60%;
+}
+#search-btn{
+    border-radius:5px;
+    border-style:hidden;
+    padding:.5rem;
+}
+
+.detailshow{
+    display: flex;
+    align-items: center;
+}
+
+.circle{
+    position: relative;
+    /* background-color: rgb(110, 109, 109); */
+    border-radius: 50%;
+    display: flex;justify-content: center;
+    align-items: center;
+height:110px;
+    width: 100px;
+    border:3px solid skyblue;
+    font-size: 1.1rem;
+    color:white;
+    /* background:conic-gradient( rgb(15, 122, 164) 0% 50%, rgb(70, 69, 69) 50% 100%); */
+    background:conic-gradient( rgb(15, 122, 164) 0% , rgb(70, 69, 69) 0%);
+   
+    /* gradient means transition of color slowly,there  are of three types 1.linear(straight line coloring, top-bottom,or left right)
+     2.radical(circle shape coloring spread from center of the circle to outward
+      3.conic-gradient (pizza slice type coloring,pie chart type)*/
+      margin-top: 25px;
+}
+.circle span{
+    position: relative;
+    z-index:2;
+}
+.progress{
+    display: flex;
+    gap:15px;
+    justify-content: space-evenly;
+    flex-wrap: wrap; /* to move element in next line wrap is used , when screen size is decreased */
+    
+}
+button:disabled{
+    opacity:1;
+    color:black;
+}
